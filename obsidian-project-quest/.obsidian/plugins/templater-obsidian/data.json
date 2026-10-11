@@ -1,0 +1,11 @@
+{
+  "templatesFolder": "90-templates",
+  "triggerOnFileCreation": true,
+  "folderTemplates": [
+    { "folder": "01-projects", "template": "90-templates/project.md" },
+    { "folder": "02-quests", "template": "90-templates/quest.md" }
+  ],
+  "enabledTemplatesHotkeys": [],
+  "syntaxHighlightingMobile": false,
+  "scriptsFolder": ""
+}

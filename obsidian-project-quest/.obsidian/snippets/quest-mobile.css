@@ -1,0 +1,86 @@
+/* ═══════════════════════════════════════════
+   📱 PROJECT QUEST 2.0 — بهینه‌سازی موبایل
+   موبایل‌فرست: لمس راحت، فونت درشت‌تر
+   ═══════════════════════════════════════════ */
+
+/* چک‌باکس بزرگ‌تر برای انگشت */
+.is-mobile .markdown-rendered input[type="checkbox"],
+.is-mobile .markdown-source-view input[type="checkbox"] {
+  width: 26px;
+  height: 26px;
+  border-radius: 9px;
+  border-width: 3px;
+  vertical-align: -6px;
+}
+
+.is-mobile .markdown-rendered ul > li.task-list-item,
+.is-mobile .markdown-source-view ul > li.task-list-item {
+  line-height: 2.3;
+  padding-block: 0.35em;
+}
+
+/* فونت و فاصله‌گذاری موبایل */
+.is-mobile .markdown-rendered,
+.is-mobile .markdown-preview-view {
+  font-size: 1.02rem;
+  line-height: 2.05;
+}
+
+/* دکمه‌ها لمس‌پسند */
+.is-mobile .pq-btn {
+  padding: 14px 20px;
+  font-size: 1rem;
+  border-radius: 16px;
+}
+
+/* کارت‌های آمار */
+.is-mobile .pq-grid {
+  grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+  gap: 10px;
+}
+
+.is-mobile .pq-stat .pq-stat-value {
+  font-size: 1.3em;
+}
+
+/* کال‌اوت‌ها جادارتر */
+.is-mobile .callout {
+  padding: 16px 18px;
+  border-radius: 18px;
+}
+
+/* تیترها کمی جمع‌تر در موبایل */
+.is-mobile .markdown-rendered h1 {
+  font-size: 1.6em;
+}
+
+.is-mobile .markdown-rendered h2 {
+  font-size: 1.28em;
+}
+
+/* نمودارها */
+.is-mobile .pq-chart {
+  height: 120px;
+  gap: 4px;
+}
+
+.is-mobile .pq-donut {
+  width: 130px;
+  height: 130px;
+  margin: 0 auto;
+}
+
+/* پدینگ راحت‌تر صفحه + ناحیه امن پایین (آیفون) */
+.is-mobile .markdown-preview-view {
+  padding: 16px 14px calc(40px + env(safe-area-inset-bottom));
+}
+
+/* نوار XP کمی بلندتر */
+.is-mobile .pq-levelbar {
+  height: 26px;
+}
+
+/* مدال‌های نشان: دو ستونه */
+.is-mobile .pq-badges {
+  grid-template-columns: repeat(2, 1fr);
+}

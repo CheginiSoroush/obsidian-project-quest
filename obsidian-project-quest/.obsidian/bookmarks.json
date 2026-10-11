@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "type": "file", "path": "00-dashboard/home.md", "title": "🏠 Home | خانه" },
+    { "type": "file", "path": "00-dashboard/stats-and-charts.md", "title": "📊 Stats | آمار" },
+    { "type": "file", "path": "00-dashboard/badges.md", "title": "🏅 Badges | نشان‌ها" },
+    { "type": "file", "path": "01-projects/projects-board.md", "title": "🗺️ Projects Board | تخته پروژه‌ها" },
+    { "type": "file", "path": "02-quests/tickets-board.md", "title": "🎫 Tickets | تخته تیکت‌ها" },
+    { "type": "file", "path": "03-habits/weekly-habits.md", "title": "🔥 Habits | عادت‌ها" },
+    { "type": "file", "path": "start-here.md", "title": "📖 Start Here | راهنما" }
+  ]
+}

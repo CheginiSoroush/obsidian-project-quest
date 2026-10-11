@@ -1,0 +1,11 @@
+{
+  "rightToLeft": false,
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "showInlineTitle": true,
+  "readableLineLength": true,
+  "attachmentFolderPath": "99-assets",
+  "showLineNumber": false,
+  "spellcheck": false
+}
