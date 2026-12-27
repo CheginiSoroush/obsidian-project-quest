@@ -30,6 +30,13 @@ Obsidian Project Quest is a ready-to-use **Obsidian vault** that turns real proj
   **🕹️ [Try the live interactive demo](https://cheginisoroush.github.io/obsidian-project-quest/#demo)** &nbsp;·&nbsp; **⬇️ [Download the vault (ZIP)](docs/obsidian-project-quest.zip)**
 </div>
 
+> [!WARNING]
+> **Security — this vault runs code from notes.** The dashboards are powered by **DataviewJS** with **Allow HTML** enabled, and **Templater** is set to run automatically when a new file is created. That is how the XP bars, charts and auto-templates work — but it also means **JavaScript inside a note executes when you open it**, with access to your vault and, through Obsidian's APIs, potentially your files.
+>
+> - Only open this vault, and notes/templates you add to it, from sources you trust. A shared or downloaded note can contain code that runs without asking.
+> - Before importing notes from someone else, read them as plain text first (or open them in a separate vault with DataviewJS/Templater disabled).
+> - Inline DataviewJS (`$=` queries) is disabled by default in this vault because the dashboards don't need it. If you don't use the dashboards, you can also turn off **Dataview → Enable JavaScript queries**, **Dataview → Allow HTML**, and **Templater → Trigger on new file creation** in settings — the notes stay readable, the game features just stop updating.
+
 ## 🖼️ What you get
 
 <div align="center">

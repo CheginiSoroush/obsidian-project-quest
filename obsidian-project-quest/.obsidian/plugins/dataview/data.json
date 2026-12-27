@@ -14,7 +14,7 @@
   "inlineJsQueryPrefix": "$=",
   "inlineQueriesInCodeBlocks": true,
   "enableDataviewJs": true,
-  "enableInlineDataviewJs": true,
+  "enableInlineDataviewJs": false,
   "prettyRenderInlineFields": true,
   "prettyRenderInlineFieldsInLivePreview": true
 }
