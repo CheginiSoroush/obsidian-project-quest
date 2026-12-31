@@ -69,7 +69,7 @@ Obsidian Project Quest یک **ولت آمادهٔ Obsidian** است که کار 
 
 1. **⬇️ [دانلود](docs/obsidian-project-quest.zip)** و extract — **یک پوشه** می‌بینی: `obsidian-project-quest`؛ ولت کاملاً دوزبانه (انگلیسی + فارسی در هر نوت).
 2. در Obsidian: **Open folder as vault** → انتخاب `obsidian-project-quest` → **Trust**. (داشبوردها خودکار زبان رابط Obsidian تو را تشخیص می‌دهند — رابط فارسی؟ برچسب‌ها و ارقام خودکار فارسی می‌شوند.)
-3. **Settings → Community plugins → Browse** → نصب ۸ پلاگین جدولِ پایین (تنظیمات ضروری از قبل داخل ولت فعال شده — راهنمای کامل: [`start-here.md`](obsidian-project-quest/start-here.md)).
+3. **Settings → Community plugins → Browse** → نصب پلاگین‌های جدولِ پایین (تنظیمات ضروری از قبل داخل ولت فعال شده — راهنمای کامل: [`start-here.md`](obsidian-project-quest/start-here.md)).
 4. **داشبورد خانه** را باز کن و *🎯 مأموریت ویژه* را تیک بزن — نوار XP بالا می‌رود و **Level-Up** می‌گیری! 🎉
 5. راست‌کلیک روی پوشهٔ پروژه‌ها → **New note** — چک‌لیست ۴۰+ کاره خودکار اعمال می‌شود. بازیِ واقعی شروع شد! ⚔️
 
@@ -88,7 +88,21 @@ Obsidian Project Quest یک **ولت آمادهٔ Obsidian** است که کار 
 
 ## 🧩 قدرت‌گرفته از پلاگین‌های کامیونیتی
 
-**Dataview** (موتور) • **Templater** (قالب خودکار) • **Tasks** (تاریخ ✅ = سوخت استریک) • **Kanban** • **Heatmap Calendar** • **Calendar** • **Homepage** • **Style Settings**
+ولت با این پلاگین‌های کامیونیتیِ فعال عرضه می‌شود و آخرین‌بار با همین نسخه‌ها بررسی شده (۲۰۲۷-۰۱-۰۱) — فهرست ماشین‌خوان: [`docs/plugin-versions.json`](docs/plugin-versions.json):
+
+| پلاگین | نسخهٔ بررسی‌شده | ریپازیتوری |
+|---|---|---|
+| **Dataview** — موتور داشبوردها | 0.5.68 | [blacksmithgu/obsidian-dataview](https://github.com/blacksmithgu/obsidian-dataview) |
+| **Templater** — قالب خودکار | 2.27.0 | [silentvoid13/Templater](https://github.com/SilentVoid13/Templater) |
+| **Tasks** — تاریخ ✅ = سوخت استریک | 8.8.1 | [obsidian-tasks-group/obsidian-tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) |
+| **Kanban** — تخته‌های پروژه و تیکت | 2.0.51 | [community-archive/obsidian-kanban](https://github.com/community-archive/obsidian-kanban) |
+| **Heatmap Calendar** — هیت‌مپ سالانه | 0.7.1 | [richardsl/heatmap-calendar-obsidian](https://github.com/richardsl/heatmap-calendar-obsidian) |
+| **Calendar** — تقویم نوت‌های روزانه | 1.5.10 | [liamcain/obsidian-calendar-plugin](https://github.com/liamcain/obsidian-calendar-plugin) |
+| **Homepage** — خانه هنگام اجرا | 4.6.1 | [mirnovov/obsidian-homepage](https://github.com/mirnovov/obsidian-homepage) |
+| **Advanced URI** — به‌صورت فعال در ولت | 2.2.1 | [vinzent03/obsidian-advanced-uri](https://github.com/vinzent03/obsidian-advanced-uri) |
+| **Style Settings** — تنظیم ظاهر | 1.0.9 | [community-archive/obsidian-style-settings](https://github.com/community-archive/obsidian-style-settings) |
+
+> 📌 مارکت Obsidian همیشه **آخرین نسخهٔ** هر پلاگین را نصب می‌کند، پس نسخه‌های تو می‌توانند جدیدتر باشند — اشکالی ندارد. اگر بعد از آپدیت پلاگینی داشبوردی خراب شد، با جدول بالا مقایسه کن تا معلوم شود کدام عوض شده. **Kanban** و **Style Settings** حالا در آرشیو کامیونیتی زندگی می‌کنند (دیگری فعالانه توسعه نمی‌یابند) — نسخه‌های فهرست‌شده آخرین ریلیزهایشان هستند و همچنان خوب کار می‌کنند.
 
 ## 🗺️ ساختار ولت
 

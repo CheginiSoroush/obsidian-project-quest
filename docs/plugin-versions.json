@@ -1,0 +1,30 @@
+{
+  "checked": "2027-01-01",
+  "note": "Community-plugin versions this vault template was last checked against. Obsidian's marketplace installs each plugin's latest release at install time, so newer versions on your machine are expected. Use this file to spot which plugin moved after an update breaks something.",
+  "plugins": [
+    { "name": "Dataview", "id": "dataview", "version": "0.5.68", "repo": "blacksmithgu/obsidian-dataview" },
+    { "name": "Templater", "id": "templater-obsidian", "version": "2.27.0", "repo": "silentvoid13/Templater" },
+    { "name": "Tasks", "id": "obsidian-tasks-plugin", "version": "8.8.1", "repo": "obsidian-tasks-group/obsidian-tasks" },
+    { "name": "Kanban", "id": "obsidian-kanban", "version": "2.0.51", "repo": "community-archive/obsidian-kanban", "archived": true },
+    { "name": "Heatmap Calendar", "id": "heatmap-calendar", "version": "0.7.1", "repo": "richardsl/heatmap-calendar-obsidian" },
+    { "name": "Calendar", "id": "calendar", "version": "1.5.10", "repo": "liamcain/obsidian-calendar-plugin" },
+    { "name": "Homepage", "id": "homepage", "version": "4.6.1", "repo": "mirnovov/obsidian-homepage" },
+    { "name": "Advanced URI", "id": "obsidian-advanced-uri", "version": "2.2.1", "repo": "vinzent03/obsidian-advanced-uri" },
+    { "name": "Style Settings", "id": "obsidian-style-settings", "version": "1.0.9", "repo": "community-archive/obsidian-style-settings", "archived": true }
+  ],
+  "vaultCommunityPluginsIds": [
+    "dataview",
+    "templater-obsidian",
+    "obsidian-kanban",
+    "obsidian-tasks",
+    "calendar",
+    "heatmap-calendar",
+    "obsidian-homepage",
+    "obsidian-advanced-uri",
+    "obsidian-style-settings"
+  ],
+  "knownIdMismatches": {
+    "obsidian-tasks": "Current marketplace id is obsidian-tasks-plugin (plugin was renamed); the vault's community-plugins.json entry predates the rename.",
+    "obsidian-homepage": "Current marketplace id is homepage; the vault ships it as obsidian-homepage (both the list entry and the settings folder), so the marketplace install lands in .obsidian/plugins/homepage/ and the bundled pre-config (.obsidian/plugins/obsidian-homepage/data.json) is not picked up. Reported for the maintainer to decide on a fix."
+  }
+}
