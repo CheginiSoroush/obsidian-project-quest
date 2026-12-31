@@ -120,6 +120,8 @@ const T = LANG === "fa"
   ? { noProjects: "هنوز پروژه‌ای نیست! اول یک قلعه بساز 🏰" }
   : { noProjects: "No projects yet! Build your first castle 🏰" };
 const n = x => LANG === "fa" ? String(x).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]) : String(x);
+// 🛡️ Escape vault data before it enters HTML — a project name containing <tags> renders as text, never as code
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 const projects = dv.pages('"01-projects"').where(p => p.type === "project").array();
 const xpOf = t => { const m = (t.text || "").match(/⭐\s*(\d+)/); return m ? Number(m[1]) : 0; };
@@ -136,7 +138,7 @@ if (projects.length === 0) {
     const w = Math.round(r.xp / max * 100);
     html += `<div style="margin-block:8px">
 <div style="display:flex;justify-content:space-between;font-weight:700;font-size:0.9em;margin-bottom:3px">
-<span><a class="internal-link" href="${r.link}">${r.name}</a></span><span>⭐ ${n(r.xp)} XP</span></div>
+<span><a class="internal-link" href="${esc(r.link)}">${esc(r.name)}</a></span><span>⭐ ${n(r.xp)} XP</span></div>
 <div class="pq-levelbar"><div class="pq-levelbar-fill" style="width:${w}%"></div></div></div>`;
   }
   html += `</div>`;

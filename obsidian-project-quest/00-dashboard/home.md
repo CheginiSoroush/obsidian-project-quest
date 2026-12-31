@@ -137,6 +137,8 @@ const T = LANG === "fa"
   ? { noProjects: "هنوز پروژه‌ای نداری! با دکمهٔ «➕ پروژه جدید» اولین قلعه‌ات را بساز 🏰", xpOf: "از", questsOf: "از", quests: "کوئست", daysLeft: "روز مانده", daysLate: "روز دیر!" }
   : { noProjects: "No projects yet! Build your first castle with the \"➕ New project\" button 🏰", xpOf: "of", questsOf: "of", quests: "quests", daysLeft: "days left", daysLate: "days late!" };
 const n = x => LANG === "fa" ? String(x).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]) : String(x);
+// 🛡️ Escape vault data before it enters HTML — a project name containing <tags> renders as text, never as code
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 // Status system — accepts English (new) AND Persian (v2.1) frontmatter values
 const STATUS_MAP = { "idea": "idea", "ایده": "idea", "in-progress": "in-progress", "در جریان": "in-progress", "درجریان": "in-progress", "paused": "paused", "متوقف": "paused", "done": "done", "تکمیل": "done" };
 const norm = s => STATUS_MAP[s] || "idea";
@@ -171,7 +173,7 @@ if (projects.length === 0) {
     const dl = days !== null && !isNaN(days) ? (days < 0 ? `<span class="pq-chip st-paused">⚠️ ${n(-days)} ${T.daysLate}</span>` : days <= 7 ? `<span class="pq-chip st-in-progress">⏳ ${n(days)} ${T.daysLeft}</span>` : ``) : ``;
     html += `<div class="pq-project">
 <div class="pq-project-head">
-<span class="pq-project-title">${icon} <a class="internal-link" href="${p.file.path}">${name}</a></span>
+<span class="pq-project-title">${icon} <a class="internal-link" href="${esc(p.file.path)}">${esc(name)}</a></span>
 <span><span class="pq-chip ${chip}">${ST_LABEL[st]}</span> ${dl}</span>
 </div>
 <div class="pq-levelbar"><div class="pq-levelbar-fill" style="width:${pct}%"></div></div>
@@ -193,6 +195,8 @@ const T = LANG === "fa"
   ? { none: "😌 هیچ ددلاین نزدیکی نداری — آرام قدم بزن قهرمان.", project: "پروژه", quest: "کوئست", overdue: "روز گذشته!", today: "امروز!", days: "روز" }
   : { none: "😌 No deadlines nearby — take it easy, hero.", project: "Project", quest: "Quest", overdue: "days overdue!", today: "Today!", days: "days" };
 const n = x => LANG === "fa" ? String(x).replace(/\d/g, d => "۰۱۲۳۴۵۶۷۸۹"[d]) : String(x);
+// 🛡️ Escape vault data before it enters HTML — a note name containing <tags> renders as text, never as code
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 
 const pages = dv.pages().where(p => !p.file.path.startsWith("90-"));
 let items = [];
@@ -212,7 +216,7 @@ if (items.length === 0) {
   let html = `<div class="pq-wrap" dir="auto">`;
   for (const it of items) {
     const chip = it.days < 0 ? `<span class="pq-chip st-paused">⚠️ ${n(-it.days)} ${T.overdue}</span>` : it.days === 0 ? `<span class="pq-chip st-paused">🔥 ${T.today}</span>` : `<span class="pq-chip st-in-progress">⏳ ${n(it.days)} ${T.days}</span>`;
-    html += `<div class="pq-deadline"><span>${it.kind === "project" ? "🏰" : "🗡️"} <a class="internal-link" href="${it.link}">${it.name}</a></span>${chip}</div>`;
+    html += `<div class="pq-deadline"><span>${it.kind === "project" ? "🏰" : "🗡️"} <a class="internal-link" href="${esc(it.link)}">${esc(it.name)}</a></span>${chip}</div>`;
   }
   html += `</div>`;
   dv.paragraph(html);
