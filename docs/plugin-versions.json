@@ -16,15 +16,16 @@
     "dataview",
     "templater-obsidian",
     "obsidian-kanban",
-    "obsidian-tasks",
+    "obsidian-tasks-plugin",
     "calendar",
     "heatmap-calendar",
-    "obsidian-homepage",
+    "homepage",
     "obsidian-advanced-uri",
     "obsidian-style-settings"
   ],
-  "knownIdMismatches": {
-    "obsidian-tasks": "Current marketplace id is obsidian-tasks-plugin (plugin was renamed); the vault's community-plugins.json entry predates the rename.",
-    "obsidian-homepage": "Current marketplace id is homepage; the vault ships it as obsidian-homepage (both the list entry and the settings folder), so the marketplace install lands in .obsidian/plugins/homepage/ and the bundled pre-config (.obsidian/plugins/obsidian-homepage/data.json) is not picked up. Reported for the maintainer to decide on a fix."
+  "idFix": {
+    "fixed": "2027-01-01",
+    "obsidian-tasks": "Entry renamed to the marketplace id obsidian-tasks-plugin (the plugin was renamed upstream; the vault's list entry predated the rename).",
+    "obsidian-homepage": "Entry renamed to the marketplace id homepage, and the bundled pre-config moved from .obsidian/plugins/obsidian-homepage/ to .obsidian/plugins/homepage/ so a marketplace install actually picks it up."
   }
 }

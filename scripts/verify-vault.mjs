@@ -15,6 +15,8 @@
 //        templater: triggerOnFileCreation=true
 //   6. start-here.md carries the security warning (EN + FA) and the pinned
 //      plugin-version list, consistent with docs/plugin-versions.json
+//   7. every enabled plugin id in community-plugins.json and every bundled
+//      config folder under .obsidian/plugins/ matches a known marketplace id
 //
 // Exit code 0 = all checks pass. Zero dependencies, Node >= 16.
 
@@ -288,6 +290,31 @@ if (existsSync(pvPath)) {
   }
 } else {
   console.log("  (docs/plugin-versions.json not found — running against a bare vault folder, skipping cross-check)");
+}
+
+// ---------------------------------------------------------------------------
+// 7. Vault plugin IDs match the pinned marketplace IDs
+// ---------------------------------------------------------------------------
+console.log("\n[7] vault plugin IDs match pinned marketplace IDs");
+if (existsSync(pvPath)) {
+  const pinned = new Set(JSON.parse(readFileSync(pvPath, "utf8")).plugins.map((p) => p.id));
+  const cpPath = join(VAULT, ".obsidian/community-plugins.json");
+  if (existsSync(cpPath)) {
+    for (const id of JSON.parse(readFileSync(cpPath, "utf8"))) {
+      pinned.has(id) ? ok(`enabled plugin id is a marketplace id: ${id}`) : bad(`community-plugins.json id "${id}" matches no known marketplace id — the plugin stays unrecognized`);
+    }
+  } else {
+    bad("vault has no .obsidian/community-plugins.json");
+  }
+  const plugRoot = join(VAULT, ".obsidian/plugins");
+  if (existsSync(plugRoot)) {
+    for (const d of readdirSync(plugRoot, { withFileTypes: true })) {
+      if (!d.isDirectory()) continue;
+      pinned.has(d.name) ? ok(`bundled config folder matches a marketplace id: ${d.name}`) : bad(`bundled config folder ".obsidian/plugins/${d.name}" matches no marketplace id — its pre-config never applies to a marketplace install`);
+    }
+  }
+} else {
+  console.log("  (docs/plugin-versions.json not found — skipping ID cross-check)");
 }
 
 // ---------------------------------------------------------------------------
