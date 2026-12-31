@@ -24,6 +24,11 @@ Download and install it from [obsidian.md](https://obsidian.md) (free). Also ins
 
 > [!info] The vault defaults to **LTR** (left-to-right). Persian users who want a fully RTL editor: **Settings → Editor → Right-to left**.
 
+> [!warning] 🔐 **Security — this vault runs code from notes.** The dashboards are powered by **DataviewJS** with **Allow HTML** enabled, and **Templater** is set to run automatically when a new file is created. That is how the XP bars, charts and auto-templates work — but it also means **JavaScript inside a note executes when you open it**, with access to your vault and, through Obsidian's APIs, potentially your files.
+> - Only open this vault, and notes/templates you add to it, from sources you trust. A shared or downloaded note can contain code that runs without asking.
+> - Before importing notes from someone else, read them as plain text first (or open them in a separate vault with DataviewJS/Templater disabled).
+> - Inline DataviewJS (`$=` queries) is disabled by default in this vault because the dashboards don't need it. If you don't use the dashboards, you can also turn off **Dataview → Enable JavaScript Queries**, **Dataview → Allow HTML** and **Templater → Trigger on new file creation** — the notes stay readable, the game features just stop updating.
+
 #### Step 3 — Enable the Plugins (the most important step!)
 Go to: **Settings (gear icon) → Community plugins →**
 1. Click **Turn on community plugins**.
@@ -40,8 +45,10 @@ Go to: **Settings (gear icon) → Community plugins →**
 | 7 | **Homepage** | Opens the home dashboard every time Obsidian starts | ⭐ |
 | 8 | **Style Settings** | Appearance tweaks (optional) | — |
 
-> [!gem] After installing Dataview, open its settings and make sure **Enable JavaScript Queries** and **Allow HTML** are on (this vault pre-configures them, but double-check).
+> [!gem] After installing Dataview, open its settings and make sure **Enable JavaScript Queries** and **Allow HTML** are on (this vault pre-configures them, but double-check). Inline DataviewJS (`$=` queries) stays off — the dashboards don't use it.
 > In the Tasks settings, keep **"Set done date on every completed task"** enabled so the ✅ date is recorded automatically.
+
+> [!gem] 🧩 **Plugin versions this vault was last checked with (2027-01-01):** Dataview 0.5.68 · Templater 2.27.0 · Tasks 8.8.1 · Kanban 2.0.51 · Heatmap Calendar 0.7.1 · Calendar 1.5.10 · Homepage 4.6.1 · Style Settings 1.0.9 — plus **Advanced URI 2.2.1**, which also ships enabled in the vault's plugin list. The marketplace always installs the latest release, so newer versions are fine; if something breaks after a plugin update, compare against this list to see which one moved.
 
 #### Step 4 — Make Your First Tick! 🎯
 1. Go to [[00-dashboard/home|🏠 Home]].
@@ -152,6 +159,11 @@ obsidian-project-quest/
 
 > [!info] این ولت پیش‌فرض **چپ‌به‌راست (LTR)** است. کاربران فارسی‌زبان که ویرایشگرِ کاملاً راست‌به‌چپ می‌خواهند: **Settings → Editor → Right-to left**.
 
+> [!warning] 🔐 **امنیت — این ولت از داخل نوت‌ها کد اجرا می‌کند.** داشبوردها با **DataviewJS** و گزینهٔ **Allow HTML** روشن کار می‌کنند و **Templater** طوری تنظیم شده که با ساخت فایل جدید خودکار اجرا شود. نوار XP، نمودارها و قالب‌های خودکار همین‌طور کار می‌کنند — اما یعنی **جاوااسکریپتِ داخل یک نوت، وقتی بازش می‌کنی اجرا می‌شود** و به ولتت و از راه APIهای Obsidian حتی به فایل‌هایت دسترسی دارد.
+> - این ولت و نوت‌ها/قالب‌هایی را که به آن اضافه می‌کنی فقط از منبعی که اعتماد داری بگیر — نوت اشتراکی یا دانلودی می‌تواند کدی داشته باشد که بدون پرسیدن اجرا شود.
+> - قبل از واردکردن نوت دیگران، اول آن را به‌صورت متن ساده بخوان (یا در ولتی جداگانه با DataviewJS و Templater خاموش بازش کن).
+> - DataviewJS خطی (کوئری‌های `$=`) در این ولت پیش‌فرض خاموش است چون داشبوردها به آن نیاز ندارند. اگر از داشبوردها استفاده نمی‌کنی، می‌توانی **Dataview → Enable JavaScript Queries**، ‏**Dataview → Allow HTML** و **Templater → Trigger on new file creation** را هم خاموش کنی — نوت‌ها خوانا می‌مانند، فقط امکانات بازی به‌روز نمی‌شوند.
+
 #### قدم ۳ — فعال‌سازی پلاگین‌ها (مهم‌ترین قدم!)
 برو به: **Settings (چرخ‌دنده) → Community plugins →**
 1. **Turn on community plugins** را بزن.
@@ -168,8 +180,10 @@ obsidian-project-quest/
 | ۷ | **Homepage** | با هر بار باز شدن Obsidian، داشبورد خانه باز شود | ⭐ |
 | ۸ | **Style Settings** | تنظیم ظاهر (اختیاری) | — |
 
-> [!gem] بعد از نصب Dataview، داخل تنظیماتش مطمئن شو **Enable JavaScript Queries** و **Allow HTML** روشن‌اند (این ولت از قبل تنظیمش کرده، ولی چک کن).
+> [!gem] بعد از نصب Dataview، داخل تنظیماتش مطمئن شو **Enable JavaScript Queries** و **Allow HTML** روشن‌اند (این ولت از قبل تنظیمش کرده، ولی چک کن). DataviewJS خطی (`$=`) خاموش می‌ماند — داشبوردها از آن استفاده نمی‌کنند.
 > در تنظیمات Tasks هم گزینهٔ **«Set done date on every completed task»** روشن باشد تا تاریخ ✅ خودکار ثبت شود.
+
+> [!gem] 🧩 **نسخه‌های پلاگین‌هایی که این ولت آخرین‌بار با آن‌ها بررسی شده (۲۰۲۷-۰۱-۰۱):** Dataview 0.5.68 · Templater 2.27.0 · Tasks 8.8.1 · Kanban 2.0.51 · Heatmap Calendar 0.7.1 · Calendar 1.5.10 · Homepage 4.6.1 · Style Settings 1.0.9 — به‌اضافهٔ **Advanced URI 2.2.1** که آن هم در فهرست پلاگین‌های ولت فعال است. مارکت همیشه آخرین نسخه را نصب می‌کند، پس نسخه‌های جدیدتر اشکالی ندارند؛ اگر بعد از آپدیت پلاگینی چیزی خراب شد، با این لیست مقایسه کن تا ببینی کدام عوض شده.
 
 #### قدم ۴ — اولین تیک را بزن! 🎯
 1. برو به [[00-dashboard/home|🏠 داشبورد خانه]].

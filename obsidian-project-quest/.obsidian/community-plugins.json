@@ -2,10 +2,10 @@
   "dataview",
   "templater-obsidian",
   "obsidian-kanban",
-  "obsidian-tasks",
+  "obsidian-tasks-plugin",
   "calendar",
   "heatmap-calendar",
-  "obsidian-homepage",
+  "homepage",
   "obsidian-advanced-uri",
   "obsidian-style-settings"
 ]

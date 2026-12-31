@@ -60,7 +60,7 @@ Obsidian Project Quest is a ready-to-use **Obsidian vault** that turns real proj
 
 1. **⬇️ [Download](docs/obsidian-project-quest.zip)** & extract — you get **one folder**: `obsidian-project-quest`, the fully bilingual vault (English + فارسی in every note).
 2. In Obsidian: **Open folder as vault** → select `obsidian-project-quest` → **Trust**. (The dashboards auto-detect your Obsidian UI language — Persian UI? Labels and digits turn Persian automatically.)
-3. **Settings → Community plugins → Browse** → install the 8 plugins listed below (essential settings ship pre-configured — see [`start-here.md`](obsidian-project-quest/start-here.md)).
+3. **Settings → Community plugins → Browse** → install the plugins listed below (essential settings ship pre-configured — see [`start-here.md`](obsidian-project-quest/start-here.md)).
 4. Open the **home dashboard** and tick *🎯 the special mission* — watch the XP bar fill and **level up!** 🎉
 5. Right-click the projects folder → **New note** — the 40+ quest checklist auto-applies. Play for real. ⚔️
 
@@ -81,7 +81,21 @@ Every new project starts with 6 phases / 40+ quests:
 
 ## 🧩 Powered by great community plugins
 
-**Dataview** (the engine) · **Templater** (auto-templates) · **Tasks** (✅ dates = streak fuel) · **Kanban** · **Heatmap Calendar** · **Calendar** · **Homepage** · **Style Settings**
+The vault ships with these community plugins enabled and was last checked against these exact versions (2027-01-01) — machine-readable list: [`docs/plugin-versions.json`](docs/plugin-versions.json):
+
+| Plugin | Checked version | Repository |
+|---|---|---|
+| **Dataview** — the engine | 0.5.68 | [blacksmithgu/obsidian-dataview](https://github.com/blacksmithgu/obsidian-dataview) |
+| **Templater** — auto-templates | 2.27.0 | [silentvoid13/Templater](https://github.com/SilentVoid13/Templater) |
+| **Tasks** — ✅ dates = streak fuel | 8.8.1 | [obsidian-tasks-group/obsidian-tasks](https://github.com/obsidian-tasks-group/obsidian-tasks) |
+| **Kanban** — project & ticket boards | 2.0.51 | [community-archive/obsidian-kanban](https://github.com/community-archive/obsidian-kanban) |
+| **Heatmap Calendar** — yearly heatmap | 0.7.1 | [richardsl/heatmap-calendar-obsidian](https://github.com/richardsl/heatmap-calendar-obsidian) |
+| **Calendar** — daily-notes calendar | 1.5.10 | [liamcain/obsidian-calendar-plugin](https://github.com/liamcain/obsidian-calendar-plugin) |
+| **Homepage** — home on startup | 4.6.1 | [mirnovov/obsidian-homepage](https://github.com/mirnovov/obsidian-homepage) |
+| **Advanced URI** — ships enabled in the vault | 2.2.1 | [vinzent03/obsidian-advanced-uri](https://github.com/vinzent03/obsidian-advanced-uri) |
+| **Style Settings** — appearance tweaks | 1.0.9 | [community-archive/obsidian-style-settings](https://github.com/community-archive/obsidian-style-settings) |
+
+> 📌 Obsidian's marketplace installs each plugin's **latest** release, so your versions can be newer — that's fine. If a dashboard ever breaks after a plugin update, compare against the table above to spot what moved. **Kanban** and **Style Settings** now live in the community archive (no longer actively maintained) — the listed versions are their final releases and still work fine.
 
 ## 🗺️ Vault structure
 
