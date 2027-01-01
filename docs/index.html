@@ -205,6 +205,13 @@
     .plug b{font-size:.92rem;font-weight:900}
     .must{background:var(--green-l);color:var(--green-d);border:1.5px solid var(--green);font-size:.6rem;font-weight:900;padding:2px 8px;border-radius:999px}
     .plug p{color:var(--txt2);font-weight:600;font-size:.82rem;line-height:1.8}
+    .warnbox{max-width:820px;margin:28px auto 0;background:var(--yellow-l);border:2px solid var(--yellow);border-radius:var(--r);padding:18px 20px;text-align:start}
+    .warnbox h2{font-size:1rem;font-weight:900;margin-bottom:8px}
+    .warnbox p,.warnbox li{color:var(--txt2);font-weight:600;font-size:.87rem;line-height:2}
+    .warnbox ul{margin-top:8px;padding-inline-start:20px}
+    .warnbox b{color:var(--txt)}
+    .plug-versions{margin-top:18px;text-align:center;color:var(--txt2);font-weight:700;font-size:.85rem;line-height:2}
+    .plug-versions a{color:var(--green-d);font-weight:900}
 
     /* ---------- faq ---------- */
     .faq{max-width:720px;margin-inline:auto;display:grid;gap:10px}
@@ -291,6 +298,18 @@
           </div>
         </div>
       </div>
+      <div class="wrap">
+        <div class="warnbox rv" role="note">
+        <h2>⚠️ امنیت — این ولت از داخل نوت‌ها کد اجرا می‌کند</h2>
+        <p>داشبوردها با <b>DataviewJS</b> و گزینهٔ <b>Allow HTML</b> کار می‌کنند و <b>Templater</b> طوری تنظیم شده که هنگام ساخت فایل جدید خودکار اجرا شود؛ یعنی <b>جاوااسکریپت داخل یک نوت وقتی بازش می‌کنی اجرا می‌شود</b> و به ولتت و از راه APIهای Obsidian حتی به فایل‌هایت دسترسی دارد.</p>
+        <ul>
+          <li>این ولت و نوت‌ها/قالب‌هایی را که به آن اضافه می‌کنی <b>فقط از منبع مورد اعتماد</b> بگیر؛ نوت اشتراکی یا دانلودی می‌تواند کدی داشته باشد که بدون پرسیدن اجرا شود.</li>
+          <li>قبل از واردکردن نوت دیگران، اول آن را به‌صورت متن ساده بخوان (یا در ولت جداگانه‌ای با DataviewJS و Templater خاموش بازش کن).</li>
+          <li>اگر از داشبوردها استفاده نمی‌کنی، می‌توانی در تنظیمات <b>Dataview → Enable JavaScript queries</b>، ‏<b>Dataview → Allow HTML</b> و <b>Templater → Trigger on new file creation</b> را خاموش کنی — نوت‌ها خوانا می‌مانند، فقط امکانات بازی به‌روز نمی‌شوند.</li>
+        </ul>
+      </div>
+    </div>
+
     </section>
 
     <div class="marquee" aria-hidden="true"><div class="m-track">
@@ -494,6 +513,7 @@
           <div class="plug rv"><div class="top"><b>Homepage</b></div><p>با هر باز شدن Obsidian، داشبورد خانه باز شود.</p></div>
           <div class="plug rv"><div class="top"><b>Style Settings</b></div><p>تنظیم ظاهر (اختیاری و برای شخصی‌سازی).</p></div>
         </div>
+        <p class="plug-versions rv">📌 نسخه‌های دقیق پلاگین‌ها که ولت آخرین‌بار با آن‌ها بررسی شده (۲۰۲۷-۰۱-۰۱) در فهرست ماشین‌خوان <a href="plugin-versions.json"><code>docs/plugin-versions.json</code></a> است؛ مارکت Obsidian آخرین نسخهٔ هر پلاگین را نصب می‌کند، پس نسخهٔ تو می‌تواند جدیدتر باشد.</p>
       </div>
     </section>
 
@@ -549,6 +569,18 @@
           </div>
         </div>
       </div>
+      <div class="wrap">
+        <div class="warnbox rv" role="note">
+        <h2>⚠️ Security — this vault runs code from notes</h2>
+        <p>The dashboards are powered by <b>DataviewJS</b> with <b>Allow HTML</b> enabled, and <b>Templater</b> is set to run automatically when a new file is created — so <b>JavaScript inside a note executes when you open it</b>, with access to your vault and, through Obsidian's APIs, potentially your files.</p>
+        <ul>
+          <li>Only open this vault, and notes/templates you add to it, <b>from sources you trust</b>. A shared or downloaded note can contain code that runs without asking.</li>
+          <li>Before importing notes from someone else, read them as plain text first (or open them in a separate vault with DataviewJS/Templater disabled).</li>
+          <li>If you don't use the dashboards, you can turn off <b>Dataview → Enable JavaScript queries</b>, <b>Dataview → Allow HTML</b>, and <b>Templater → Trigger on new file creation</b> in settings — the notes stay readable, the game features just stop updating.</li>
+        </ul>
+      </div>
+    </div>
+
     </section>
 
     <div class="marquee" aria-hidden="true"><div class="m-track">
@@ -752,6 +784,7 @@
           <div class="plug rv"><div class="top"><b>Homepage</b></div><p>Open the home dashboard every time Obsidian starts.</p></div>
           <div class="plug rv"><div class="top"><b>Style Settings</b></div><p>Optional appearance tuning.</p></div>
         </div>
+        <p class="plug-versions rv">📌 The exact plugin versions this vault was last checked against (2027-01-01) are listed in the machine-readable <a href="plugin-versions.json"><code>docs/plugin-versions.json</code></a>; Obsidian's marketplace installs each plugin's latest release, so yours can be newer.</p>
       </div>
     </section>
 
